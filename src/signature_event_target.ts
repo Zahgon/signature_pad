@@ -4,13 +4,7 @@ export class SignatureEventTarget {
   /* tslint:enable: variable-name */
 
   constructor() {
-    try {
-      this._et = new EventTarget();
-    } catch {
-      // Using document as EventTarget to support iOS 13 and older.
-      // Because EventTarget constructor just exists at iOS 14 and later.
-      this._et = document;
-    }
+      throw new Error("STUB");
   }
 
   addEventListener(
@@ -18,11 +12,11 @@ export class SignatureEventTarget {
     listener: EventListenerOrEventListenerObject | null,
     options?: boolean | AddEventListenerOptions,
   ): void {
-    this._et.addEventListener(type, listener, options);
+      throw new Error("STUB");
   }
 
   dispatchEvent(event: Event): boolean {
-    return this._et.dispatchEvent(event);
+      throw new Error("STUB");
   }
 
   removeEventListener(
@@ -30,6 +24,6 @@ export class SignatureEventTarget {
     callback: EventListenerOrEventListenerObject | null,
     options?: boolean | EventListenerOptions,
   ): void {
-    this._et.removeEventListener(type, callback, options);
+      throw new Error("STUB");
   }
 }

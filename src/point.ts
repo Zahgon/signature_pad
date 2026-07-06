@@ -13,33 +13,18 @@ export class Point implements BasicPoint {
   public time: number;
 
   constructor(x: number, y: number, pressure?: number, time?: number) {
-    if (isNaN(x) || isNaN(y)) {
-      throw new Error(`Point is invalid: (${x}, ${y})`);
-    }
-    this.x = +x;
-    this.y = +y;
-    this.pressure = pressure || 0;
-    this.time = time || Date.now();
+      throw new Error("STUB");
   }
 
   public distanceTo(start: BasicPoint): number {
-    return Math.sqrt(
-      Math.pow(this.x - start.x, 2) + Math.pow(this.y - start.y, 2),
-    );
+      throw new Error("STUB");
   }
 
   public equals(other: BasicPoint): boolean {
-    return (
-      this.x === other.x &&
-      this.y === other.y &&
-      this.pressure === other.pressure &&
-      this.time === other.time
-    );
+      throw new Error("STUB");
   }
 
   public velocityFrom(start: BasicPoint): number {
-    return this.time !== start.time
-      ? this.distanceTo(start) / (this.time - start.time)
-      : 0;
+      throw new Error("STUB");
   }
 }
